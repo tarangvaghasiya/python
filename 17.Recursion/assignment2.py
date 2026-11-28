@@ -90,6 +90,14 @@
 
 # 9
 
+# def check(s):
+#     if s == "":
+#         return True
+#     if  s[0] < '0' or s[0] >'9':
+#         return False
+#     return check(s[1:])
+# print(check("143734478"))
+
 # 10
 
 # def digital_root(n):
