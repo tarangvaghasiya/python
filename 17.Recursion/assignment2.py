@@ -59,20 +59,32 @@
 
 # 6
 
-# def is_prime(n, i=2):
-#     if n == i:
-#         return True
+def is_prime(n, i=2):
+    if n == i:
+        return True
 
-#     if n % i == 0:
-#         return False
+    if n % i == 0:
+        return False
 
-#     return is_prime(n, i + 1)
+    return is_prime(n, i + 1)
 
 
 # print(is_prime(29))  
 # print(is_prime(10)) 
 
 # 7
+
+# def find(n, d):
+#     if n == 0:
+#         return d == 0
+
+#     if n % 10 == d:
+#         return True
+
+#     return find(n // 10, d)
+
+
+# print(find(4826, 8))
 
 # 8
 

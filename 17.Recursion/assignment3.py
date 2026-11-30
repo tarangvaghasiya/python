@@ -80,17 +80,7 @@
 
 # 7
 
-# def find(n, d):
-#     if n == 0:
-#         return d == 0
 
-#     if n % 10 == d:
-#         return True
-
-#     return find(n // 10, d)
-
-
-# print(find(4826, 8))
 
 
 # 8
