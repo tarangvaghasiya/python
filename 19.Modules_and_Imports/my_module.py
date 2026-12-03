@@ -1,13 +1,17 @@
-def greet(name):
-    print("Hello", name)
+# def greet(name):
+#     print("Hello", name)
 
 
-def add(a, b):
-    return a + b
+# def add(a, b):
+#     return a + b
 
 
-def multiply(a, b):
-    return a * b
+# def multiply(a, b):
+#     return a * b
 
 
-college = "CodingGita"
+# college = "CodingGita"
+
+import cw
+
+print(__name__)
